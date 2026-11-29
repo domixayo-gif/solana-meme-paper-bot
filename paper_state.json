@@ -1,5 +1,18 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab": {
+      "symbol": "FAUCET",
+      "entry_price": 0.0001945,
+      "entry_time": 1795918439.7341666,
+      "position_usd": 20.0
+    },
+    "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
+      "symbol": "Fortnite2",
+      "entry_price": 0.0001881,
+      "entry_time": 1795918439.7422898,
+      "position_usd": 20.0
+    }
+  },
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -68,10 +81,12 @@
     "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump",
     "61yuZf1JyTKqoCfS784SusFGVekA6YUsGTfDg3o6pump",
     "GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump",
-    "Xb6V46U9hHHxiJnoAFxiEqEh59owzdt1ZL9q5zpVSoL"
+    "Xb6V46U9hHHxiJnoAFxiEqEh59owzdt1ZL9q5zpVSoL",
+    "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
+    "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw"
   ],
   "daily_realized_gross_usd": 0.0,
-  "daily_key": "2026-11-28",
+  "daily_key": "2026-11-29",
   "checked_tokens": {
     "BZdMHeSGP1jc4PhJaV4zrLkFe5jKuthTxKPJ3ZMkpump": 1792600779.475962,
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump": 1792600779.7706702,
@@ -4009,7 +4024,26 @@
     "6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump": 1795922160.5564587,
     "C6pZVzryX2ryJjBewypsw9dbdmAMJeTLFqDE5HwApump": 1795922160.5564659,
     "GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump": 1795922160.5564716,
-    "GaHF6qb2tirjh8U9EqtdceqCArXhmeDbjoE623jdpump": 1795922160.556477
+    "GaHF6qb2tirjh8U9EqtdceqCArXhmeDbjoE623jdpump": 1795922160.556477,
+    "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump": 1795940039.7341151,
+    "6uJDuniatz3mFsWAud4F2weXq9zcq9xRAy6T424bpump": 1795940039.7341294,
+    "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump": 1795940039.734136,
+    "E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6": 1795940039.7341406,
+    "4ap6xNcyzZSUXNwiENFnACDqjZst5fCGKRtrexMcRckU": 1795940039.734145,
+    "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": 1795940039.734149,
+    "Xq8EA8SAtt8JWVdZWjkcny6QuSzjfgE86r6hYu4pump": 1795940039.7341528,
+    "9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump": 1795940039.7341566,
+    "DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK": 1795940039.73416,
+    "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab": 1795940039.7341704,
+    "5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump": 1795940039.742229,
+    "ComfKQuDpaN9Parwj6q8vUTptzYCJhDLvLCUjCArpump": 1795940039.74224,
+    "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump": 1795940039.7422495,
+    "G9P6eJFK9FXgfEVkzJYUr5yERq13USyoqKPdp4HDpump": 1795940039.7422585,
+    "3wKLGZRX9p2YWaRUW4Dpr2Vz5qicn485J2JZ43xJpump": 1795940039.7422667,
+    "38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump": 1795940039.7422745,
+    "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795940039.7422957,
+    "6ny6bph6epkSg2JrqgXY96y5sNFXmkE31NRwjXjtpump": 1795940039.7483242,
+    "FR8nSJK7iUMLimfKN3uWj81BpkrD95jWp8MXLVUYpump": 1795940039.748334
   },
   "daily_realized_net_usd": 0.0
 }
