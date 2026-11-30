@@ -1,12 +1,5 @@
 {
-  "open_positions": {
-    "3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump": {
-      "symbol": "PORN",
-      "entry_price": 5.349e-05,
-      "entry_time": 1796000101.477602,
-      "position_usd": 20.0
-    }
-  },
+  "open_positions": {},
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -4099,7 +4092,24 @@
     "44JtiR3bu8NVLeHJcdPCP75jJMAWDjzrihFGNeyGpump": 1796021701.4845352,
     "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE": 1796021701.4845479,
     "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump": 1796021701.4845557,
-    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump": 1796021701.4845665
+    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump": 1796021701.4845665,
+    "H7ZkwjP4aXT1pztYkGKAuk24JxJtWjqWvk4kBGydpump": 1796052225.6292493,
+    "5uSfuivtiLPPENqcsjxEpfeBVX3hUnhZ3ZHSXdiBNqGC": 1796052225.6292617,
+    "GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ": 1796052225.62927,
+    "8yiEG7y7o9CxTPjKX3quC1ZRWpFRJcNXVwpKdbzApump": 1796052225.6292758,
+    "AQu588a25geeYFsn1HKceHGrSmfBbx8BncaiPozWpump": 1796052225.6292815,
+    "VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump": 1796052225.6292863,
+    "2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump": 1796052225.6292906,
+    "3rPDVvCpXeUSszaPg9dYoTkGkMVtWfDoAsUs1s6ZFE4u": 1796052225.6292956,
+    "AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump": 1796052225.6293006,
+    "8jD5ZCYtFUFgq8KfXr5kbgkPHQxuJkFuvUiDhCh6pump": 1796052225.6293046,
+    "6o54xJNZWUxJTer5fTQHTqNViB8oGTySFkorxP9tpump": 1796052225.629309,
+    "QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump": 1796052225.6293135,
+    "4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump": 1796052225.6293182,
+    "FqY1QeGqzqdkxgcatJKgWM89BFoJ8mKs56vkaoPMpump": 1796052225.629327,
+    "4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump": 1796052225.6293342,
+    "AbHTqQFvgs5W6iXRMhpqpZ4W1x4pGKjTESt99eqDpump": 1796052225.6293418,
+    "Acr3vAWdqoQTCJv5QrtfsopQTcD56rAhGaLcBEKrpump": 1796052225.6293488
   },
   "daily_realized_net_usd": 0.0
 }
