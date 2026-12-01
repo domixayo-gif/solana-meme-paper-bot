@@ -1,12 +1,5 @@
 {
-  "open_positions": {
-    "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": {
-      "symbol": "ILLAMA",
-      "entry_price": 0.0003991,
-      "entry_time": 1796078823.8233333,
-      "position_usd": 20.0
-    }
-  },
+  "open_positions": {},
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -83,7 +76,7 @@
     "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump"
   ],
   "daily_realized_gross_usd": 0.0,
-  "daily_key": "2026-11-30",
+  "daily_key": "2026-12-01",
   "checked_tokens": {
     "BZdMHeSGP1jc4PhJaV4zrLkFe5jKuthTxKPJ3ZMkpump": 1792600779.475962,
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump": 1792600779.7706702,
@@ -4137,7 +4130,24 @@
     "D4arhKPx8DcS8LA6GPSmCp1tJ3rMMkinvah3KH6spump": 1796100423.8281808,
     "8JvMHeAFENkqjNda498mkekHMCNHKtySWbew3ytTpump": 1796100423.8281863,
     "EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump": 1796100423.828192,
-    "2toUh2CEdnb4cbF8UCN67BgMYLzgLZmEHB1BBmZGpump": 1796100423.8281963
+    "2toUh2CEdnb4cbF8UCN67BgMYLzgLZmEHB1BBmZGpump": 1796100423.8281963,
+    "Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump": 1796145349.378151,
+    "3KKnTefhgAf3E2L765AZX9oaHFqhXs5rxhfi11NJa7Dy": 1796145349.3781652,
+    "8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump": 1796145349.378174,
+    "GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump": 1796145349.37818,
+    "AAFoA9EbEW8xcX8kcnJRc6dggGadXvNBfpGEdXcgNx7H": 1796145349.3781857,
+    "CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump": 1796145349.3781917,
+    "Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj": 1796145349.3781986,
+    "G7TMFkWxM7CyjXChU6UTd4BBJhGq2uZ4QzZL4i1Cpump": 1796145349.3782036,
+    "H5e6QUx9QCZXu3kkpDY1rv7mmsGvFkfRAZwTxKENpump": 1796145349.378209,
+    "CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump": 1796145349.3782144,
+    "DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump": 1796145349.3782196,
+    "CGKAZKWmVzXMEPoTQCtAi6cBKpk7iZ3wADMopwe2pump": 1796145349.378225,
+    "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump": 1796145349.37823,
+    "G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump": 1796145349.3782349,
+    "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump": 1796145349.3782418,
+    "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump": 1796145349.378256,
+    "Asie2xTtutUwgkhcDScTpeJLEjPM2iK7ysHPPdew1RHk": 1796145349.3782668
   },
   "daily_realized_net_usd": 0.0
 }
