@@ -1,5 +1,18 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": {
+      "symbol": "LAURA",
+      "entry_price": 0.001704,
+      "entry_time": 1796605313.0165777,
+      "position_usd": 20.0
+    },
+    "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump": {
+      "symbol": "BTC",
+      "entry_price": 0.0003212,
+      "entry_time": 1796605313.021724,
+      "position_usd": 20.0
+    }
+  },
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -73,10 +86,12 @@
     "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
     "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
     "3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump",
-    "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump"
+    "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
+    "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+    "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump"
   ],
   "daily_realized_gross_usd": 0.0,
-  "daily_key": "2026-12-06",
+  "daily_key": "2026-12-07",
   "checked_tokens": {
     "BZdMHeSGP1jc4PhJaV4zrLkFe5jKuthTxKPJ3ZMkpump": 1792600779.475962,
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump": 1792600779.7706702,
@@ -4427,7 +4442,31 @@
     "DzNPZVQjwVY3AEQPkKve6Wb14jcvVLPmzVpYJT6Ppump": 1796605042.646946,
     "5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump": 1796605042.6469507,
     "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump": 1796605042.6469529,
-    "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump": 1796605042.6469572
+    "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump": 1796605042.6469572,
+    "HBm4YvfW5TLuBTHZjQ7r774BUPKuGdm9YjrbBBBhpump": 1796626913.016556,
+    "atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T": 1796626913.0165675,
+    "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796626913.016573,
+    "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796626913.0165823,
+    "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": 1796626913.0217135,
+    "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump": 1796626913.021729,
+    "V6WfFe3czXve7qkWX2zq6hQKy4iEVKaaM6MCNpjmxfd": 1796626913.027539,
+    "GqsHrRpm5hWXSZcZFVb1VirjJAyRq26NubQx2Ky5pump": 1796626913.0275455,
+    "CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump": 1796626913.027551,
+    "F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump": 1796626913.027557,
+    "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H": 1796626913.0275624,
+    "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump": 1796626913.0275674,
+    "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump": 1796626913.0275726,
+    "9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump": 1796626913.0275779,
+    "CqTSXwgHPksQ6RxDMX2kr5TYcejJYAVBQ5h4Nu5ppump": 1796626913.0275817,
+    "CsDcpDpdMMqeYv4qpHBFRBVsyw73JtkC1mNryj2epump": 1796626913.0275862,
+    "9xvxhXrDStNvBwq4Qer8zTuMhz3Qfd8Woj7CygmwXwfb": 1796626913.027591,
+    "BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL": 1796626913.0275955,
+    "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump": 1796626913.027601,
+    "BjYi9x2TXvcwrzMxNVqDdQszZGURNq3qxn2i3dxpump": 1796626913.0276058,
+    "QUANTbYNgqoRwpsmv9HrnQCUUMegSSqBPtyWMBL1RRf": 1796626913.0276105,
+    "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796626913.0276165,
+    "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796626913.0276217,
+    "GJ4GR93VgWnkArzkoap3P7ofKaUxMWXQ4p3iKfq3pump": 1796626913.027626
   },
   "daily_realized_net_usd": 0.0
 }
