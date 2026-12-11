@@ -1,5 +1,12 @@
 {
-  "open_positions": {},
+  "open_positions": {
+    "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH": {
+      "symbol": "BCAT",
+      "entry_price": 6.266e-05,
+      "entry_time": 1797006225.8612862,
+      "position_usd": 20.0
+    }
+  },
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -76,7 +83,8 @@
     "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
     "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
     "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
-    "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump"
+    "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
+    "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH"
   ],
   "daily_realized_gross_usd": 0.0,
   "daily_key": "2026-12-11",
@@ -4637,7 +4645,29 @@
     "5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump": 1796973064.72511,
     "DRqLZse3fsYcraHQzM65pKEvURu2eyfoEWAN3uV6pump": 1796973064.7251136,
     "CdyW64vHgyRKLJc829d5HhH2hAtpFz3BWwVqURqDpump": 1796973064.7251172,
-    "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices": 1796973064.72512
+    "5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices": 1796973064.72512,
+    "FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH": 1797027825.8612442,
+    "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump": 1797027825.8612578,
+    "E6mpimonwVZAeX3ATuFLr7MSYTWSpAAv5TzQWp5fu9hb": 1797027825.8612669,
+    "4LPzsjnMAxVWdaySJGj3MALUhuHdvjsHbJibDKVTpump": 1797027825.8612733,
+    "9VRtwFYCHaFcVCJsXD7CKCCxMoxGcJQMKM7gMwrZpump": 1797027825.8612795,
+    "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH": 1797027825.8612897,
+    "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP": 1797027825.8684886,
+    "DTwVAQoZ8yL6andTE3MZDzdro6q6YFijDYf4FXSEpump": 1797027825.868502,
+    "3ynxKf8NbB8K4tsxYKRtuSoNu1RgxTTZvqEpKSVapump": 1797027825.8685095,
+    "5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump": 1797027825.8685167,
+    "Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump": 1797027825.8685284,
+    "6sNQYZ5uRC6kf6vBwgH5aUadHL6NA4PYRNe46ftcpump": 1797027825.8685381,
+    "FW1emWkujmm53NdpasxXepUj2EJjgihkA24o812SvXVj": 1797027825.868547,
+    "A9ysh156UYKjLeCStTQRt8EmsArKhpER8MGvsnyDLHAX": 1797027825.868556,
+    "7oaTR3m3aJxnkxx7V4Kub1dpZ3egFTYgAkqqEutGpump": 1797027825.8685632,
+    "CsM7CnSdYpwxZd3AZgd4jz9kUjTtiG7WBfh86s42pump": 1797027825.8685708,
+    "q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup": 1797027825.8685791,
+    "28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump": 1797027825.8685865,
+    "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump": 1797027825.868595,
+    "3oWzLH1zsnN6LoXqKKeKrbsBXmV2QttjiixcoKs6SjZf": 1797027825.8686004,
+    "13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump": 1797027825.868605,
+    "4CkybHeXmynRrEqy3k8FNQkSWCGa145HEphmgWREpump": 1797027825.868613
   },
   "daily_realized_net_usd": 0.0
 }
