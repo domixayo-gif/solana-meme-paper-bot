@@ -1,12 +1,5 @@
 {
-  "open_positions": {
-    "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump": {
-      "symbol": "SONNY",
-      "entry_price": 0.000168,
-      "entry_time": 1797406096.3413248,
-      "position_usd": 20.0
-    }
-  },
+  "open_positions": {},
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -4839,7 +4832,24 @@
     "Etvtu5FZXYJx5K2nWMdNh4WErttjn9uUuA7vQYr3pump": 1797427696.3476944,
     "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797427696.3477128,
     "AdeQidEMtDYYtZVjvSD5PRHjHM3X3Wtw4q6dUkRqpump": 1797427696.3477235,
-    "EgkHprB9WiJYFm94M7bvHWnTucZ7xFp5QooAoXyApump": 1797427696.3477333
+    "EgkHprB9WiJYFm94M7bvHWnTucZ7xFp5QooAoXyApump": 1797427696.3477333,
+    "92MY6p4MqQD28B2Ty1gEjg8zYRDgcLqCvFFAdhU6pump": 1797466463.2498748,
+    "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump": 1797466463.2498963,
+    "9hDZ2z6N1dRwARrfh2KaFFN1ZPUgFJ6VfDReeo1Xpump": 1797466463.2499049,
+    "36RwhNgh61HbBb3HUZUBpJWuur4baytt1e9gfFVLpump": 1797466463.2499113,
+    "DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump": 1797466463.2499187,
+    "GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump": 1797466463.2499266,
+    "9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump": 1797466463.249933,
+    "6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump": 1797466463.24994,
+    "HTS2es9z12nrVEtDKDQvKyzED9a4VwrWwc9jYPw7pump": 1797466463.2499459,
+    "EG7SexYz7RfQTuJo8p9wAToi1pAUrXzUZrTgYURGpump": 1797466463.2499523,
+    "PNqkuM4Jfapci6AE2x3uwezbotgfG9HJU4rAcryGsvm": 1797466463.2499614,
+    "4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump": 1797466463.2499683,
+    "qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump": 1797466463.2499797,
+    "FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump": 1797466463.249989,
+    "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump": 1797466463.249996,
+    "HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump": 1797466463.250005,
+    "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht": 1797466463.2500114
   },
   "daily_realized_net_usd": 0.0
 }
