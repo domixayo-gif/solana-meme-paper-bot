@@ -1,12 +1,5 @@
 {
-  "open_positions": {
-    "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
-      "symbol": "2027",
-      "entry_price": 0.0007188,
-      "entry_time": 1798443453.613199,
-      "position_usd": 20.0
-    }
-  },
+  "open_positions": {},
   "seen_tokens": [
     "nAuyx14mHoXjzdBipvNMJxNC31jjYdPqMGaNfhHpump",
     "8uWftzVoVBqyPJj6Xq9kRUtnz54W5GP4pd4smwZHpump",
@@ -6101,7 +6094,32 @@
     "3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump": 1798465053.613192,
     "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798465053.613203,
     "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH": 1798465053.620228,
-    "24aMy53nxLhqFMXo9i6muXADSehGDtvvi3Uw2s8wpump": 1798465053.6202416
+    "24aMy53nxLhqFMXo9i6muXADSehGDtvvi3Uw2s8wpump": 1798465053.6202416,
+    "3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi": 1798502985.3677702,
+    "HyRRohQmwar6VXj1PdfTvEwo4KYt7JjcXerwYiBspump": 1798502985.3677888,
+    "5xNcFoixwmmEBTmT8udtYCPgntyDwUnaRLzB3eLSpump": 1798502985.3677962,
+    "8ZuTtbFUYLmeeVbRstkVYJDDgErcfQbbVmNxuqumpump": 1798502985.367802,
+    "B8G67Yk8rKsQ7Y7udzhJPibq2DqCY2sczaFakdnFeAxE": 1798502985.3678088,
+    "EfFaRx6fidcrkAvzMVCGxPbmWMchCPV3cdwYczFTnWFa": 1798502985.3678145,
+    "modU6fpB3qW4SgKozdL9qJVYge8jFSmCFhkkejkpump": 1798502985.36782,
+    "9QDeMEj4CpSzs35rWawJSaKVU4cCkLUpX3a4iHgopump": 1798502985.3678255,
+    "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC": 1798502985.3678339,
+    "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump": 1798502985.3678396,
+    "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": 1798502985.3678448,
+    "4u9MJv5vURW55hBiZdj2t9Z1dtL3YMLktZ2UJQ9ypump": 1798502985.36785,
+    "GDBbYR7bbcHHjNcRTWFcQuSJ3M2ArypHFbd2FmFzpump": 1798502985.3678548,
+    "CHUyhCusKD5iePq3btXSvJ7SpgzBYYanuKBWoM4Gpump": 1798502985.3678596,
+    "8sJY3yept9W5xP2jyMayEViUt2BgGt4JpuFux6kKmMcC": 1798502985.3678637,
+    "4AhDPs8B91USbZ65vvS3jFFZAMxeN5EcYMLTqQN9pump": 1798502985.3678684,
+    "7RUnPfPdYygRYvdkd5crcei99J1AzF9CQexWnwarpump": 1798502985.3678746,
+    "ALJkae914uHWkhYpNakWU9FUdxJGzEwVd2zGJyqk4iMS": 1798502985.367881,
+    "371B7pUrbXgZohPm5U3Qi8QUtatkvZ1cAqXo4p5Lpump": 1798502985.3678868,
+    "9aCrb72RRDpRoaRcoL6he5FfJc86tsKC2cuTKEDkgate": 1798502985.3678925,
+    "2ApUb5JLkwJWrLLguz4EuyRrubhmE93DAwmHt4cypump": 1798502985.3678982,
+    "5tq6nr4C2Uh8wAsnrobaHyA1RvYBuCP69QZxDw4rbMMS": 1798502985.3679056,
+    "Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump": 1798502985.3679106,
+    "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP": 1798502985.3679206,
+    "sea1uwk1sU9UqkLswg1TM5DLuMP2them6HyL3qC2av6": 1798502985.367924
   },
   "daily_realized_net_usd": 0.0
 }
